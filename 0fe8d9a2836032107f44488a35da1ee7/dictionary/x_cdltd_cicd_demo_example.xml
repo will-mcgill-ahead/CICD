@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7a491de2836032107f44488a35da1ee1" label="Example" max_length="40" name="x_cdltd_cicd_demo_example" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Column 1" max_length="40" name="column_1" type="string"/>
+    </element>
+</database>
